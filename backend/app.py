@@ -18,13 +18,13 @@ SECRET_KEY = os.getenv("SECRET_KEY", "your-secret-key-change-in-production")
 ALGORITHM = "HS256"
 ACCESS_TOKEN_EXPIRE_MINUTES = 60 * 24 * 7  # 7天
 
-# 数据库配置（使用云运维平台同库）
+# 数据库配置（独立数据库 ecy）
 DB_CONFIG = {
     "host": os.getenv("DB_HOST", "localhost"),
     "port": int(os.getenv("DB_PORT", 3306)),
     "user": os.getenv("DB_USER", "root"),
     "password": os.getenv("DB_PASSWORD", ""),
-    "database": os.getenv("DB_NAME", "vm_management"),
+    "database": os.getenv("DB_NAME", "ecy"),
 }
 
 # ============== 密码加密 ==============
